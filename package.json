@@ -1,0 +1,33 @@
+{
+  "name": "ai-front-desk-checkup",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit any public website for AI search & agent readiness (robots.txt, /llms.txt, /.well-known/mcp.json, JSON-LD schema, and optional live MCP probe).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brandon Covington (@brandocovi) <brandon@cowboylogic.app>",
+  "homepage": "https://cowboylogic.app/front-desk",
+  "bin": {
+    "ai-checkup": "./bin/checkup.mjs"
+  },
+  "exports": {
+    ".": "./src/checkup.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/checkup.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "llms-txt",
+    "mcp",
+    "aeo",
+    "geo",
+    "ai-visibility",
+    "robots-txt",
+    "json-ld",
+    "local-seo",
+    "cowboy-logic"
+  ]
+}

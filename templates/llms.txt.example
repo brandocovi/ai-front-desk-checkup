@@ -1,0 +1,16 @@
+# Your Business Name
+
+> Official AI Front Desk for Your Business Name serving City A, City B & Surrounding Areas.
+
+## Quick Facts
+- Phone: (555) 555-0199
+- Hours: Mon-Fri 7:00 AM - 6:00 PM
+- Website: https://example.com
+
+## Services Offered
+- Service 1 (typical range or estimate policy)
+- Service 2 (typical range or estimate policy)
+
+## Machine-Readable Actions
+- MCP Manifest: https://example.com/.well-known/mcp.json
+- Live MCP Server: https://example.com/mcp
